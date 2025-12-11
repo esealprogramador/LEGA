@@ -146,20 +146,21 @@ const Index = () => {
                 <CardDescription>Configura cada cortina del pedido</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
-                <CortinaTabs
+                
+                <CortinaEditor
+                  
+                  cortina={cortinas[cortinaActiva]}
+                  precios={precios}
+                  onUpdate={(campo, valor) => actualizarCortina(cortinaActiva, campo, valor)}
+                  subtotal={calcularTotalCortina(cortinas[cortinaActiva])} aperturaSeleccionada={''} gramTelaSeleccionado={''}                />
+                                <CortinaTabs
                   cortinas={cortinas}
                   activa={cortinaActiva}
                   onSelect={setCortinaActiva}
                   onAgregar={agregarCortina}
                   onEliminar={eliminarCortina}
                 />
-                
-                <CortinaEditor
-                  cortina={cortinas[cortinaActiva]}
-                  precios={precios}
-                  onUpdate={(campo, valor) => actualizarCortina(cortinaActiva, campo, valor)}
-                  subtotal={calcularTotalCortina(cortinas[cortinaActiva])}
-                />
+
               </CardContent>
             </Card>
           </div>

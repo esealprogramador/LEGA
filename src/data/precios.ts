@@ -119,11 +119,11 @@ export const PRECIOS_LOCALES: Precios = {
   ],
   sistemas: [
     { id: 'sistema32_blanco_plastico', nombre: 'Sistema 32mm cadena plástica blanca', precio: 14300 },
-    { id: 'sistema32_metalica', nombre: 'Sistema 32mm cadena metálica', precio: 17500 },
     { id: 'sistema32_negro_plastico', nombre: 'Sistema 32mm cadena plástica negra', precio: 14300 },
+    { id: 'sistema32_metalica', nombre: 'Sistema 32mm cadena metálica', precio: 17500 },
     { id: 'sistema38_blanco_plastico', nombre: 'Sistema 38mm cadena plástica blanca', precio: 17500 },
-    { id: 'sistema38_metalica', nombre: 'Sistema 38mm cadena metálica', precio: 19000 },
     { id: 'sistema38_negro_plastico', nombre: 'Sistema 38mm cadena plástica negra', precio: 17500 },
+    { id: 'sistema38_metalica', nombre: 'Sistema 38mm cadena metálica', precio: 19000 },
     { id: 'sistema50_blanco_plastico', nombre: 'Sistema 50mm cadena plástica blanca', precio: 31000 },
     { id: 'sistema50_metalica', nombre: 'Sistema 50mm cadena metálica', precio: 35000 }
   ],

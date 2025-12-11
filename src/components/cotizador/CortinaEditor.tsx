@@ -16,7 +16,7 @@ interface CortinaEditorProps {
   subtotal: number;
 }
 
-export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, aperturaSeleccionada, onUpdate, subtotal }: CortinaEditorProps) => {
+export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, onUpdate, subtotal }: CortinaEditorProps) => {
   const telaSeleccionada = precios.telas.find(t => t.id === cortina.telaSeleccionada);
 
   return (
@@ -176,7 +176,6 @@ export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, apertura
               <SelectItem key={sistema.id} value={sistema.id}>
                 <span className="flex justify-between gap-4">
                   <span>{sistema.nombre}</span>
-                  <span className="text-gold font-medium">${sistema.precio.toLocaleString()}/m</span>
                 </span>
               </SelectItem>
             ))}
@@ -249,7 +248,6 @@ export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, apertura
         <div className="flex items-center justify-between p-3 rounded-lg bg-secondary/50">
           <div>
             <p className="font-medium">Zócalo a la vista</p>
-            <p className="text-sm text-muted-foreground">+${precios.adicionales.zocaloForrado.toLocaleString()}/m</p>
           </div>
           <Switch
             checked={cortina.zocaloForrado}
@@ -260,7 +258,6 @@ export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, apertura
         <div className="flex items-center justify-between p-3 rounded-lg bg-secondary/50">
           <div>
             <p className="font-medium">Peso de cadena</p>
-            <p className="text-sm text-muted-foreground">+${precios.adicionales.pesoCadena.toLocaleString()}</p>
           </div>
           <Switch
             checked={cortina.conPeso}
@@ -271,7 +268,6 @@ export const CortinaEditor = ({ cortina, precios, gramTelaSeleccionado, apertura
         <div className="flex items-center justify-between p-3 rounded-lg bg-secondary/50">
           <div>
             <p className="font-medium">Caja</p>
-            <p className="text-sm text-muted-foreground">+${precios.adicionales.caja.toLocaleString()}/m</p>
           </div>
           <Switch
             checked={cortina.caja}

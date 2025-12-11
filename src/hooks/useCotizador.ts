@@ -57,8 +57,10 @@ export const useCotizador = (precios: Precios) => {
     const precioSistema = anchoM * sistema.precio;
     const precioZocalo = cortina.zocaloForrado ? precios.adicionales.zocaloForrado * anchoM : 0;
     const precioPeso = cortina.conPeso ? precios.adicionales.pesoCadena : 0;
+    const precioCaja = cortina.caja ? precios.adicionales.caja : 0;
 
-    const subtotal = precioTela + precioSistema + precioZocalo + precioPeso;
+
+    const subtotal = precioTela + precioSistema + precioZocalo + precioPeso + precioCaja;
     const conPorcentaje = subtotal * (1 + porcentajeExtra / 100);
 
     return conPorcentaje;
